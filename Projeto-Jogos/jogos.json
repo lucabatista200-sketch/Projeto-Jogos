@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1,
+        "nome": "Mario Kart",
+        "ano de lançamento": null,
+        "gênero": null,
+        "quantidade de horas": null,
+        "desenvolvedor": "nintendo"
+    },
+    {
+        "id": 2,
+        "nome": "Mario Kart",
+        "ano_de_lancamento": "",
+        "genero": "",
+        "quantidade_de_horas": "20",
+        "desenvolvedor": "nintendo"
+    }
+]
